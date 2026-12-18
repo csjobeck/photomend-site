@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Photomend Privacy Policy</title>
+<meta name="description" content="How Photomend handles your photos, your album, purchases and usage data.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,600&family=Source+Sans+3:wght@400;600&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../icon.png">
+</head>
+<body>
+<header><a href="../"><img src="../icon.png" alt=""><span>Photomend</span></a></header>
+<main>
+  <h1>Privacy policy</h1>
+  <p class="updated">Last updated 18 December 2026</p>
+
+  <p class="lede">Your album lives in your own iCloud. A photo leaves your device only when you restore it: it is sent securely to the AI model that restores it, passes through my server without being stored, and is deleted by the AI provider within an hour. There is no account, no name and no email.</p>
+
+  <h2>Who is responsible</h2>
+  <p>Photomend is made by Christian Sjøbeck, Denmark. Contact: <a href="mailto:christian@sjobeckdigital.dk">christian@sjobeckdigital.dk</a>.</p>
+
+  <h2>Your album</h2>
+  <p>Your photos, the restored versions and the details you add (year, place, colours, notes, captions) are stored on your device and in your own private iCloud (Apple's CloudKit private database), so the album syncs between your iPhone, iPad and Mac. I can't see or access it.</p>
+
+  <h2>Restoring a photo</h2>
+  <p>When you press Restore, Photomend sends the photo and the details you entered for it (for example the decade, place, colours and any change you asked for) over an encrypted connection to my restore server, which runs on Cloudflare. The server passes them on to <a href="https://fal.ai">fal.ai</a>, which runs Google's image model that does the restoration, and passes the restored picture back to your device.</p>
+  <ul>
+    <li><strong>My server does not store your photo or the result.</strong> They are streamed through.</li>
+    <li><strong>fal.ai</strong> is asked not to store the input or the result, and to delete the files within an hour.</li>
+    <li><strong>Google</strong>, which makes the model, may keep requests for a short time to prevent abuse, under its own terms.</li>
+    <li>Cloudflare, as the host of my server, handles the network connection (such as your IP address) to deliver the request.</li>
+  </ul>
+
+  <h2>What my server keeps</h2>
+  <p>To handle credits and purchases the server keeps only:</p>
+  <ul>
+    <li>a random anonymous account number and a secret (stored only as a hash), created on your device and synced through your iCloud Keychain;</li>
+    <li>your credit balance (photos and retries);</li>
+    <li>your purchases: Apple's transaction number, the product and the date;</li>
+    <li>a record of each restore: a random id, whether it finished or failed, and the time. It contains no photo and none of your text;</li>
+    <li>a one-way hash of your iCloud user identifier, used only so the free photos can be given once per Apple Account. It can't be turned back into your identity.</li>
+  </ul>
+  <p>To give the free photos once per device, the server asks Apple's DeviceCheck service, which stores two bits of information per device for me. I can't read a device identifier from it.</p>
+  <p>The server holds no name or email. Because of that, I can't look up an account by person. If you want your server data deleted, email me and we'll work out how to identify your account.</p>
+
+  <h2>Camera, Photos and scanning</h2>
+  <p>The camera is used only when you choose to scan prints, with Apple's document scanner. Photomend asks only for permission to <em>add</em> photos to your library; it can't see your other photos. When you pick photos to restore, only those you select are read.</p>
+
+  <h2>Purchases</h2>
+  <p>Purchases are handled by Apple. I don't receive your payment details. The server checks Apple's signed receipt for each purchase before adding the credits, and removes them if Apple refunds the purchase.</p>
+
+  <h2>Anonymous usage data</h2>
+  <p>To find out which features are used and where things go wrong, Photomend sends anonymous usage signals through <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a>, a privacy-focused analytics service based in Germany. A signal records that something happened, with coarse details: for example that a restore started, finished or failed, that a photo was saved, or that the welcome screen was finished. Each signal also includes general technical details such as the app version, system version, device model and language. Signals never contain your photos, captions, notes or place names.</p>
+  <p>TelemetryDeck receives a hashed, anonymous identifier, so I can count how many people use a feature but can't tell who they are. The data isn't linked to you, isn't used for advertising, and isn't combined with other data.</p>
+  <p><strong>To turn it off,</strong> open Photomend, tap the settings button and turn off <em>Share anonymous usage</em>. Nothing is sent after that.</p>
+
+  <h2>Ads and tracking</h2>
+  <p>Photomend has no ads and doesn't track you across other apps or websites.</p>
+
+  <h2>Children</h2>
+  <p>Photomend is not directed at children and doesn't knowingly collect information from them.</p>
+
+  <h2>Your rights</h2>
+  <p>You can delete photos and albums in the app at any time, and the copies in iCloud follow. The anonymous usage data can't be traced to a person; switching off <em>Share anonymous usage</em> stops it immediately. Under the GDPR you can contact me with any question or request about your data.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the new version will be posted here with a new date.</p>
+</main>
+<footer>© 2026 Christian Sjøbeck · <a href="../support/">Support</a></footer>
+</body>
+</html>
